@@ -30,6 +30,10 @@ const Portfolio = () => {
   };
 
   useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
+  useEffect(() => {
     const handleScroll = () => {
       const sections = ['home', 'about', 'experience', 'projects', 'skills', 'contact'];
       const current = sections.find(section => {
@@ -424,7 +428,7 @@ const Portfolio = () => {
                       <Phone size={24} className="text-black group-hover:text-white transition-colors" />
                     </div>
                     <div>
-                      <p className="text-zinc-500 text-sm mb-1">Phone</p>
+                      <p className="text-zinc-500 text-sm mb-1">{t.contact.phone}</p>
                       <a href="tel:+905414581131" className="text-black text-lg font-medium hover:text-zinc-600 transition-colors">+90 541 458 1131</a>
                     </div>
                   </div>
@@ -434,8 +438,8 @@ const Portfolio = () => {
                       <MapPin size={24} className="text-black group-hover:text-white transition-colors" />
                     </div>
                     <div>
-                      <p className="text-zinc-500 text-sm mb-1">Location</p>
-                      <p className="text-black text-lg font-medium">Izmir, Türkiye</p>
+                      <p className="text-zinc-500 text-sm mb-1">{t.contact.location}</p>
+                      <p className="text-black text-lg font-medium">{t.contact.locationValue}</p>
                     </div>
                   </div>
                 </div>

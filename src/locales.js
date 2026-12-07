@@ -132,6 +132,9 @@ export const translations = {
       name: "Name",
       namePlaceholder: "Enter your name",
       email: "Email",
+      phone: "Phone",
+      location: "Location",
+      locationValue: "İzmir, Türkiye",
       emailPlaceholder: "Enter your email",
       message: "Your message",
       messagePlaceholder: "Type your message here",
@@ -180,8 +183,8 @@ export const translations = {
           description: "Endüstriyel forklift güvenlik sistemi ErgoSafe'in web platformunun ana geliştiricisiyim.",
           points: [
             "Üçüncü parti cihaz sunucusundan gelen verileri canlı video, GPS/RTLS takibi, DMS/ADAS alarmları ve 12'den fazla rapor sayfasına dönüştüren Go (Fiber) backend'i ve Next.js arayüzünü yazdım.",
-            "Oturum yönetiminde kritik bir güvenlik açığı bulup raporladım, yetkisiz veri erişimi sorunlarını düzelttim; Redis ile istek sınırlama, IP kısıtlaması, secret rotasyonu ve iki aşamalı doğrulama ekledim.",
-            "Üçüncü parti yazılım bağımlılığını kaldırmak için yeni bir Java 21 / Spring Boot 4 backend yazıyorum. Müşteri sunucuları için tek komutla çalışan bir kurulum betiği ve GitHub Actions ile CI/CD hattı kurdum.",
+            "Oturum yönetiminde kritik bir güvenlik açığı bulup raporladım, yetkisiz veri erişimi sorunlarını düzelttim; Redis ile rate limiting, IP kısıtlaması, secret rotation ve MFA ekledim.",
+            "Üçüncü parti yazılım bağımlılığını kaldırmak için yeni bir Java 21 / Spring Boot 4 backend yazıyorum. Müşteri sunucuları için tek komutla çalışan bir kurulum betiği ve GitHub Actions ile CI/CD pipeline'ı kurdum.",
             "YOLOX forklift/insan tespit modeli için CVAT'ta veri hazırladım (yaklaşık 500 görseli yeniden etiketledim), şirketin GPU sunucusunda yerel LLM'leri test ettim."
           ]
         },
@@ -207,7 +210,7 @@ export const translations = {
           name: "MedicoPilot",
           type: "Hackathon · Üçüncülük",
           desc: "Yapay zeka destekli radyoloji asistanı, SolveX AI Hackathon 2026 (3 kişilik ekip).",
-          details: "Hekim onayı zorunlu, iki ajanlı bir hazırla-kontrol et kurgusu: Gemma 4 MR raporunun taslağını yazıyor, Llama 3.3 70B güvenlik açısından kontrol ediyor. Spring Boot, Python AI worker, Kafka, Redis, MongoDB ve React; Docker Compose ile çalışıyor.",
+          details: "Hekim onayı zorunlu, iki ajanlı bir maker-checker kurgusu: Gemma 4 MR raporunun taslağını yazıyor, Llama 3.3 70B güvenlik açısından kontrol ediyor. Spring Boot, Python AI worker, Kafka, Redis, MongoDB ve React; Docker Compose ile çalışıyor.",
           url: "https://github.com/tunaBasar/MedicoPilot"
         },
         {
@@ -276,6 +279,9 @@ export const translations = {
       name: "İsim",
       namePlaceholder: "İsminizi girin",
       email: "E-posta",
+      phone: "Telefon",
+      location: "Konum",
+      locationValue: "İzmir, Türkiye",
       emailPlaceholder: "E-posta adresinizi girin",
       message: "Mesajınız",
       messagePlaceholder: "Mesajınızı buraya yazın",
